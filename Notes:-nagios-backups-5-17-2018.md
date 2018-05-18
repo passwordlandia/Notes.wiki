@@ -46,3 +46,6 @@ READ THE WHOLE CHAPTER AND STOP AT CHAPTER 25,
 If arguing for a multiple backup environment argue the critical nature of it. then argue about backing it up to tape, so if the worst happens and we have to back up by tape, we need an onsite backup so it takes an hour instead of 2 weeks. Also if you can have 2 onsite backups awesome. Have an onsite backup, and offsite backup and periodically test and make sure your backups work. It can be a cron reminder. If using the Continuous Archiving and PITR your backup server will be typically be the same size.
 
 One really good way to check your backups is to install your backups on your testserver. The postgres server holds all of our data, nfs servers holds all of our files, cacti and nagios, is a web platform to see monitoring and trending.
+
+
+Click here for part 2 of my notes: https://github.com/passwordlandia/Notes/wiki/Notes:-nagios-backups-5-17-2018-part-2: 
