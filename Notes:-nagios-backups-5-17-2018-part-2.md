@@ -9,3 +9,7 @@ SECURITY ISSUES: Most organizations will do audits on your machines but in a lot
 Part of our job is not just to learn here but to keep learning, and to keep in that stream of data.
 
 You would want to aggregate all of your logs together so you can look at things happening across multiple machines. For instance 20 error logins. Also you can interfere with trends happening like one server not responding one day and you can't just reboot it. It's live real time fixes.
+
+click here for part 3 of my notes
+
+https://github.com/passwordlandia/Notes/wiki/Notes:-nagios-backups-5-17-2018-part-3:-Installing-your-Logserver-Lab
