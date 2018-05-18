@@ -48,4 +48,6 @@ If arguing for a multiple backup environment argue the critical nature of it. th
 One really good way to check your backups is to install your backups on your testserver. The postgres server holds all of our data, nfs servers holds all of our files, cacti and nagios, is a web platform to see monitoring and trending.
 
 
-Click here for part 2 of my notes: https://github.com/passwordlandia/Notes/wiki/Notes:-nagios-backups-5-17-2018-part-2: 
+Click here for part 2 of my notes
+
+https://github.com/passwordlandia/Notes/wiki/Notes:-nagios-backups-5-17-2018-part-2:
