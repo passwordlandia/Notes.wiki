@@ -21,3 +21,7 @@ tail -F /var/log/messages
 And to verify it is working, restart a service something on your client like systemctl restart or something. And check to see if anything is populating on your logserver. It's best to make sure that each server is up side by side to check changes.
 
 Then you want to add your echo statement to all of your scripts prior to turning in the lab assignment in order to complete the homework due.
+
+click here to link to my final page of notes
+
+https://github.com/passwordlandia/Notes/wiki/Notes:-nagios-backups-5-17-2018-part-4:-RPM-comments,-and-Writing-a-Spec-File-Intro.
