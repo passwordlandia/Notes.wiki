@@ -24,4 +24,4 @@ Then you want to add your echo statement to all of your scripts prior to turning
 
 click here to link to my final page of notes
 
-https://github.com/passwordlandia/Notes/wiki/Notes:-nagios-backups-5-17-2018-part-4:-RPM-comments,-and-Writing-a-Spec-File-Intro.
+https://github.com/passwordlandia/Notes/wiki/Notes:-nagios-backups-5-17-2018-part-4:-RPM-comments,-and-Writing-a-Spec-File-Intro
