@@ -1,6 +1,6 @@
 Our syslog is there by default. issue the following commands.
 
-vi /etc/rsyslog.conf # (uncomment TCP and UDP available ports)
+vim /etc/rsyslog.conf # (uncomment TCP and UDP available ports)
 
 systemctl restart rsyslog.service
 
